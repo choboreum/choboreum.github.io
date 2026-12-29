@@ -15,3 +15,12 @@ dist/
 # Private resume
 resume/application.html
 resume/images/boreum.jpg
+
+# Local archives
+/boreum/
+/br/
+/br2/
+/fighteam/
+
+# WordPress
+/wp/
